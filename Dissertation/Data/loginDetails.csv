@@ -1,0 +1,4 @@
+username,password,authority
+Admin,password1,1
+Customer,password2,2
+Auditor,password3,3
